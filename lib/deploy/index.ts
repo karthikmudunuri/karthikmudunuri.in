@@ -1,4 +1,4 @@
-// const REPOSITORY_URL = "https://github.com/karthikmudunuri/sylph";
+// const REPOSITORY_URL = "https://github.com/karthikmudunuri/Karthikmudunuri";
 // const PROJECT_NAME = "portfolio";
 // const REPOSITORY_NAME = "portfolio";
 // const REDIRECT_URL = "https://twitter.com/karthikmudunuri";
