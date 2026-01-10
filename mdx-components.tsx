@@ -8,7 +8,7 @@ import MDXImage from "@/components/image";
 import Link from "@/components/link";
 import Preview from "@/components/preview";
 import { cn } from "@/lib/cn";
-
+import { LinearProductThinking } from "@/components/crafts/linear-product-thinking";
 import { MDXRemote } from "next-mdx-remote/rsc";
 import React from "react";
 import rehypePrettyCode from "rehype-pretty-code";
@@ -29,6 +29,7 @@ const components: MDXComponents = {
       </div>
     );
   },
+  LinearProductThinking: () => <LinearProductThinking />,
   Preview: ({ children, codeblock, compact, ...props }) => (
     <Preview codeblock={codeblock ? codeblock : undefined} compact={compact} {...props}>
       {children}

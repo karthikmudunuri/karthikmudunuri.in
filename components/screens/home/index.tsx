@@ -4,6 +4,7 @@ import { Posts } from "@/components/posts";
 
 import Link from "next/link";
 
+
 const Spacer = () => <div style={{ marginTop: "24px" }} />;
 
 const FlipSentencesComponent = () => {
@@ -60,6 +61,7 @@ export default function Home() {
       <FadeIn.Item>
         <Posts category="writings" />
       </FadeIn.Item>
+      
       <Spacer />
     </FadeIn.Container>
   );

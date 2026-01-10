@@ -47,6 +47,7 @@ export const Layout = ({ post, route }: Props) => {
 
   return (
     <React.Fragment>
+      
       <div className="flex flex-col">
         <div>
           <h1>{post.title}</h1>
@@ -63,7 +64,7 @@ export const Layout = ({ post, route }: Props) => {
       <MDX source={post.content} />
 
       <PostNavigation posts={posts} />
-      {/* <TableOfContents title={post.title} /> */}
+      {/* <ChronicleChaptersNavMenu /> */}
     </React.Fragment>
   );
 };

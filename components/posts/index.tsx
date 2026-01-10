@@ -99,7 +99,15 @@ function CraftLayout({ posts, category }: { posts: Post[]; category: string }) {
             <NextViewTransition href={`/${category}/${post.slug}`}>
               <div className="relative aspect-video w-full overflow-hidden border border-border bg-muted">
                 {post.media?.video ? (
-                  <video src={post.media.video} className="h-full w-full object-cover" muted playsInline loop />
+                  <video
+                    src={post.media.video}
+                    poster={post.media?.image}
+                    className="h-full w-full object-cover"
+                    muted
+                    playsInline
+                    autoPlay
+                    loop
+                  />
                 ) : post.media?.image ? (
                   <Image src={post.media.image} alt={post.title} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 33vw" />
                 ) : (
@@ -129,6 +137,7 @@ function WorksLayout({ works }: { works: Work[] }) {
                     className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-105"
                     muted
                     playsInline
+                    autoPlay
                     loop
                   />
                 ) : work.image ? (
